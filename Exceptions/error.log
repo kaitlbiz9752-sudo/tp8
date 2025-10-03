@@ -1,0 +1,10 @@
+[2025-10-03 16:27:24] Validation échouée pour User[nom=, age=25] : Nom d'utilisateur invalide
+EX4.InvalidUserException: Nom d'utilisateur invalide
+	at Exceptions/EX4.User.validate(User.java:16)
+	at Exceptions/EX4.MainUser.main(MainUser.java:14)
+
+[2025-10-03 16:27:24] Validation échouée pour User[nom=Bob, age=16] : Utilisateur mineur (âge=16)
+EX4.InvalidUserException: Utilisateur mineur (âge=16)
+	at Exceptions/EX4.User.validate(User.java:19)
+	at Exceptions/EX4.MainUser.main(MainUser.java:14)
+
